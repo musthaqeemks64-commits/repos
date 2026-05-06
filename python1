@@ -1,0 +1,8 @@
+#python
+import mysql.connector
+mydb=mysql.connector.connect(host="localhost",user="root",passwd="",database="sales_db")
+mycursor=mydb.cursor()
+cursor=mydb.cursor()
+cursor.execute("SELECT AVG(price)FROM sales_data")
+avg_result=cursor.fetchall()
+print(avg_result)
